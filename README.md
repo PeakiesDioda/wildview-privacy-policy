@@ -4,7 +4,7 @@ Updated December 5, 2026
 
 [České znění](#zásady-ochrany-osobních-údajů) · [Support / Podpora](#support)
 
-This policy describes how the WildView app for Android and iOS handles data. For privacy questions or requests, contact [dioda@email.cz](mailto:dioda@email.cz).
+This policy describes how the WildView app for Android and iOS handles data. For privacy questions or requests, contact [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net).
 
 ## Mail accounts and trail camera photos
 
@@ -34,7 +34,7 @@ If you email support, the developer receives your email address and the content 
 
 Local photos and settings are kept so they remain available to you in WildView. You can delete downloaded photos in the app, remove a mail account to delete its saved credentials, and clear diagnostic logs. You can revoke location access in the device settings. Copies saved or shared elsewhere are managed in the destination app, device, or service.
 
-For questions about your data, requests to access or correct information you sent to support, or requests to delete it, write to [dioda@email.cz](mailto:dioda@email.cz). Other providers, such as your email and map services, handle requests concerning their own records.
+For questions about your data, requests to access or correct information you sent to support, or requests to delete it, write to [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net). Other providers, such as your email and map services, handle requests concerning their own records.
 
 ---
 
@@ -42,7 +42,7 @@ For questions about your data, requests to access or correct information you sen
 
 Aktualizováno 5. prosince 2026
 
-Tyto zásady popisují, jak aplikace WildView pro Android a iOS pracuje s údaji. Dotazy a žádosti týkající se soukromí posílejte na [dioda@email.cz](mailto:dioda@email.cz).
+Tyto zásady popisují, jak aplikace WildView pro Android a iOS pracuje s údaji. Dotazy a žádosti týkající se soukromí posílejte na [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net).
 
 ## E-mailové účty a snímky z fotopastí
 
@@ -72,10 +72,10 @@ Pokud napíšete podpoře, vývojář obdrží vaši e-mailovou adresu a obsah z
 
 Fotky a nastavení zůstávají v zařízení, abyste je měli ve WildView dostupné. V aplikaci můžete stažené fotky smazat, odebrat e-mailový účet včetně jeho uloženého hesla a vymazat diagnostické logy. Souhlas s přístupem k poloze můžete odvolat v nastavení zařízení. Kopie uložené nebo sdílené jinam spravujte v cílové aplikaci, zařízení nebo službě.
 
-S dotazy k údajům odeslaným podpoře a se žádostmi o přístup, opravu či smazání napište na [dioda@email.cz](mailto:dioda@email.cz). Ohledně údajů zpracovávaných poskytovatelem e-mailu nebo map se obracejte na příslušného poskytovatele.
+S dotazy k údajům odeslaným podpoře a se žádostmi o přístup, opravu či smazání napište na [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net). Ohledně údajů zpracovávaných poskytovatelem e-mailu nebo map se obracejte na příslušného poskytovatele.
 
 ## Support
 
-**Podpora WildView:** S dotazy k aplikaci, hlášením problémů a žádostmi týkajícími se soukromí pište na [dioda@email.cz](mailto:dioda@email.cz). Při hlášení problému pomůže verze WildView, model zařízení, verze systému a stručný postup, jak problém nastal.
+**Podpora WildView:** S dotazy k aplikaci, hlášením problémů a žádostmi týkajícími se soukromí pište na [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net). Při hlášení problému pomůže verze WildView, model zařízení, verze systému a stručný postup, jak problém nastal.
 
-**WildView support:** For help, bug reports, and privacy requests, email [dioda@email.cz](mailto:dioda@email.cz). If you are reporting a problem, include the WildView version, device model, operating system version, and the steps that led to the issue.
+**WildView support:** For help, bug reports, and privacy requests, email [wildview@racetimeflow.net](mailto:wildview@racetimeflow.net). If you are reporting a problem, include the WildView version, device model, operating system version, and the steps that led to the issue.
